@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <div class="d-flex min-vh-100 mx-4 flex-lg-column">
+      <!-- Navbar Start -->
+      <div
+        class="d-flex align-items-center px-4"
+        id="navbarCard"
+        style="
+          width: 200px;
+          height: fit-content;
+          position: sticky;
+          top: 50%;
+          transform: translateY(-50%);
+        "
+      >
+        <nav class="navbar navbar-expand-lg w-100" style="width: 100%">
+          <div class="container-fluid">
+            <button
+              class="navbar-toggler d-lg-none border-0"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul
+                class="navbar-nav mb-2 mb-lg-0 gap-3 d-flex flex-column w-100"
+              >
+                <li class="nav-item">
+                  <a class="nav-link navLink" href="#mainContent"
+                    ><i class="bi bi-house-fill me-2"></i>Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navLink" href="#tentang"
+                    ><i class="bi bi-person-fill me-2"></i>Tentang</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navLink" href="#portfolio"
+                    ><i class="bi bi-image me-2"></i>Portfolio</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navLink" href="#skills"
+                    ><i class="bi bi-code-slash me-2"></i>Skills</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link navLink" href="#contact"
+                    ><i class="bi bi-envelope me-2"></i>Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <!-- Navbar End -->
+      <!-- Hero Section Start -->
+      <div class="flex-grow-1 d-flex" id="mainContent">
+        <section class="w-100">
+          <div class="row align-items-center justify-content-center px-5">
+            <!-- Left Content -->
+            <div class="col-lg-5">
+              <h2 class="h3 mb-3">Salira Restu Gusti</h2>
+              <p class="h5 mb-4">
+                <span class="border-bottom border-2"
+                  >Saya adalah <span id="typed"></span
+                ></span>
+              </p>
+              <p class="mb-4 text-muted fs-5">
+                Bersemangat dalam menciptakan pengalaman digital yang memadukan
+                desain inovatif dan pengembangan fungsional. Mari wujudkan visi
+                Anda menjadi karya yang nyata dan bermakna.
+              </p>
+              <div class="d-flex gap-3 mb-4">
+                <a
+                  href="#portfolio"
+                  class="btn btn-light btn-lg rounded-pill fw-bold"
+                >
+                  View My Work
+                </a>
+                <a
+                  href="#contact"
+                  class="btn btn-dark btn-lg rounded-pill fw-bold"
+                >
+                  Get In Touch
+                </a>
+              </div>
+            </div>
+            <!-- Right Image -->
+            <div class="col-lg-5">
+              <img
+                src="assets/images/foto.jpg"
+                alt="Profile"
+                class="d-block rounded-5 img-fluid"
+                style="
+                  max-width: 400px;
+                  border-radius: 30px;
+                  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+                "
+              />
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- Hero Section End -->
+      <main>
+        <div class="container my-5" id="tentang">
+          <div class="p-5 text-center rounded-3">
+            <h1 class="">Tentang</h1>
+          </div>
+          <div class="row g-5">
+            <!-- TENTANG START -->
+            <div class="col-md-6">
+              <div class="container">
+                <div class="row">
+                  <h4 class="ms-3 fs-2">Tentang Saya</h4>
+                  <p class="fs-6 ms-3 fw-medium text-body-secondary">
+                    Halo! Saya Salira Restu Gusti, seorang mahasiswa semester 3
+                    Teknik Informatika di Institut Digital Ekonomi LPKIA
+                    Bandung. Saya memiliki minat yang besar dalam pengembangan
+                    web dan desain antarmuka pengguna. Dengan latar belakang di
+                    bidang teknologi informasi, saya bersemangat untuk
+                    menciptakan solusi digital yang inovatif dan efisien. Saya
+                    percaya bahwa teknologi dapat memberikan dampak positif
+                    dalam kehidupan sehari-hari, dan saya berkomitmen untuk
+                    terus belajar dan berkembang dalam industri ini.
+                  </p>
+                  <p class="fs-6 ms-3 fw-medium text-body-secondary p-2">
+                    Selain studi saya, saya juga aktif dalam berbagai proyek
+                    pengembangan web, di mana saya telah mengasah keterampilan
+                    saya dalam pemrograman front-end dan back-end. Saya
+                    menikmati tantangan dalam menciptakan pengalaman pengguna
+                    yang menarik dan fungsional. Saya selalu terbuka untuk
+                    kolaborasi dan peluang baru yang dapat memperluas wawasan
+                    serta keterampilan saya di dunia teknologi.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- TENTANG END -->
+
+            <!-- PENDIDIKAN START -->
+            <section class="education">
+              <h2 class="fs-2 fw-medium">Pendidikan</h2>
+              <div class="edu-item">
+                <div class="dot"></div>
+                <div class="content">
+                  <h3>SMP</h3>
+                  <p class="school">SMPN 03 Bandung</p>
+                </div>
+                <span class="year">2021 - 2024</span>
+              </div>
+              <div class="edu-item">
+                <div class="dot"></div>
+                <div class="content">
+                  <h3>SMK - Teknik Komputer dan Jaringan</h3>
+                  <p class="school">SMK Telkom Bandung</p>
+                </div>
+                <span class="year">2021 - 2024</span>
+              </div>
+
+              <div class="edu-item">
+                <div class="dot"></div>
+                <div class="content">
+                  <h3>Sarjana Teknik Informatika</h3>
+                  <p class="school">Institut Digital Ekonomi LPKIA Bandung</p>
+                  <p class="desc">
+                    Mengambil langkah profesional sebagai mahasiswa Informatika
+                    dengan fokus pada pengembangan aplikasi, desain antarmuka,
+                    dan solusi digital modern.
+                  </p>
+                </div>
+                <span class="year">2024 - Saat ini</span>
+              </div>
+            </section>
+
+            <!-- PENDIDIKAN END -->
+          </div>
+        </div>
+        <section class="container">
+          <div class="p-5 text-center rounded-3" id="portfolio">
+            <h1 class="">Portfolio</h1>
+            <div class="row g-4 justify-content-center py-4 mt-3">
+              <!-- card 1 -->
+              <div class="col-md-4">
+                <div class="project-card">
+                  <img
+                    src="assets/images/porto1.png"
+                    alt=""
+                    class="project-img"
+                  />
+                  <div class="project-content text-center">
+                    <h5>Epictetus</h5>
+                  </div>
+                </div>
+              </div>
+              <!-- card 2 -->
+              <div class="col-md-4">
+                <div class="project-card">
+                  <img
+                    src="assets/images/porto2.png"
+                    alt=""
+                    class="project-img"
+                  />
+                  <div class="project-content text-center">
+                    <h5>SaFinn</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="container">
+          <div class="p-5 text-center rounded-3" id="skills">
+            <h1 class="">Skills</h1>
+            <div class="g-4 py-4">
+              <div
+                class="d-flex gap-4 flex-wrap justify-content-center align-items-center"
+              >
+                <div class="skill-wrapper">
+                  <div class="skill-icon html">
+                    <img src="assets/images/html.png" />
+                  </div>
+                  <span class="skill-text">HTML</span>
+                </div>
+
+                <div class="skill-wrapper">
+                  <div class="skill-icon css">
+                    <img src="assets/images/css3.png" />
+                  </div>
+                  <span class="skill-text">CSS</span>
+                </div>
+
+                <div class="skill-wrapper">
+                  <div class="skill-icon tailwind">
+                    <img src="assets/images/tailwind.png" />
+                  </div>
+                  <span class="skill-text">Tailwind</span>
+                </div>
+
+                <div class="skill-wrapper">
+                  <div class="skill-icon canva">
+                    <img src="assets/images/canva.png" />
+                  </div>
+                  <span class="skill-text">Canva</span>
+                </div>
+
+                <div class="skill-wrapper">
+                  <div class="skill-icon github">
+                    <img src="assets/images/github.png" />
+                  </div>
+                  <span class="skill-text">GitHub</span>
+                </div>
+
+                <div class="skill-wrapper">
+                  <div class="skill-icon nextjs">
+                    <img src="assets/images/next.png" />
+                  </div>
+                  <span class="skill-text">NextJS</span>
+                </div>
+              </div>
+              <div class="row g-4 justify-content-center py-4 mt-3">
+                <!-- card 1 -->
+                <div class="col-md-4">
+                  <div class="project-card">
+                    <img
+                      src="assets/images/bnsp.jpg"
+                      alt=""
+                      class="project-img"
+                    />
+                    <div class="project-content text-center">
+                      <h5>Data Science</h5>
+                    </div>
+                  </div>
+                </div>
+                <!-- card 2 -->
+                <div class="col-md-4">
+                  <div class="project-card">
+                    <img
+                      src="assets/images/toefl.jpg"
+                      alt=""
+                      class="project-img"
+                    />
+                    <div class="project-content text-center">
+                      <h5>TOEFL</h5>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="contact" class="contact-section py-5">
+          <div class="container">
+            <div class="text-center mb-4">
+              <h2 class="fw-bold">Kontak Saya</h2>
+              <p class="text-muted">Hubungi saya melalui form berikut.</p>
+            </div>
+
+            <div class="row justify-content-center">
+              <div class="col-lg-6 col-md-8 col-sm-10">
+                <form class="contact-form">
+                  <div class="mb-3">
+                    <label class="form-label">Nama</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Masukkan nama kamu"
+                      required
+                    />
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="Masukkan email kamu"
+                      required
+                    />
+                  </div>
+
+                  <div class="mb-3">
+                    <label class="form-label">Pesan</label>
+                    <textarea
+                      rows="5"
+                      class="form-control"
+                      placeholder="Tulis pesan kamu..."
+                      required
+                    ></textarea>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="btn btn-dark w-100 py-2 fw-semibold"
+                  >
+                    Kirim Pesan
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+    <script>
+      const { animate, scroll } = Motion;
+    </script>
+    <script src="assets/js/typed.js"></script>
+  </body>
+</html>
